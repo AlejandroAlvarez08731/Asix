@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rainbow Six Siege Tournament</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Rainbow Six Siege Tournament</h1>
+            <p>Torneo de Eliminación Directa - 4 Equipos</p>
+        </header>
+
+        <nav>
+            <button onclick="showTab('clasificacion')" class="active">Clasificación</button>
+            <button onclick="showTab('equipos')">Equipos</button>
+            <button onclick="showTab('calendario')">Calendario</button>
+        </nav>
+
+        <!-- Tabla de Clasificación -->
+        <section id="clasificacion" class="tab-content active">
+            <h2>Tabla de Clasificación</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Posición</th>
+                        <th onclick="sortTable('name')">Equipo</th>
+                        <th onclick="sortTable('wins')">Victorias</th>
+                        <th onclick="sortTable('losses')">Derrotas</th>
+                        <th onclick="sortTable('points')">Puntos</th>
+                    </tr>
+                </thead>
+                <tbody id="clasificacionBody">
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Lista de Equipos -->
+        <section id="equipos" class="tab-content">
+            <h2>Equipos Participantes</h2>
+            <div id="teamsGrid">
+            </div>
+        </section>
+
+        <!-- Calendario de Partidas -->
+        <section id="calendario" class="tab-content">
+            <h2>Calendario de Partidas</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Ronda</th>
+                        <th>Equipos</th>
+                        <th>Fecha</th>
+                        <th>Hora</th>
+                        <th>Estado</th>
+                        <th>Resultado</th>
+                    </tr>
+                </thead>
+                <tbody id="calendarioBody">
+                </tbody>
+            </table>
+        </section>
+    </div>
+</body>
+</html>
